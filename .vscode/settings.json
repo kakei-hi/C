@@ -1,3 +1,4 @@
 {
-    "chat.useAgentsMdFile": true
+    "chat.useAgentsMdFile": true,
+    "r.lsp.promptToInstall": false
 }

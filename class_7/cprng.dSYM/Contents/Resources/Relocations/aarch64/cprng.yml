@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/hidekazukakei/Documents/GitHub/course/C/class_7/cprng'
+relocations:     []
+...
